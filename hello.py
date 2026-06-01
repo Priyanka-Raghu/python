@@ -233,7 +233,7 @@ class Dog(Animal):
     def bark(self):
         return f"{self.name} says woof!"
 
-# Create a dog - using positional argument
+# Create a dog - using positional argument details
 my_dog = Dog("Buddy")
 # Or with named argument
 my_dog2 = Dog(name="Max")
@@ -245,4 +245,4 @@ print(my_dog.sleep())  # Buddy is sleeping
 # Dog can also do dog things
 print(my_dog.bark())   # Buddy says woof!
 
-
+print(my_dog.bark())
